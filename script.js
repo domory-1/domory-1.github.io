@@ -13,7 +13,7 @@
       "hero.affiliation":
         "Sophomore Undergraduate in Computer Science and Technology<br />School of Computer Engineering and Science, <strong>Shanghai University</strong>",
       "hero.bio":
-        "I am a second-year undergraduate student at the School of Computer Engineering and Science, Shanghai University, majoring in Computer Science and Technology. My current research explores <strong>AI Agent Watermarking</strong>—investigating imperceptible, verifiable, and robust provenance mechanisms for autonomous LLM agents across multi-step reasoning and tool-use trajectories.",
+        "I am a second-year undergraduate student at the School of Computer Engineering and Science, Shanghai University, majoring in Computer Science and Technology, advised by <a href=\"https://openreview.net/profile?id=~Pengzhou_Cheng1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-link\">Prof. Pengzhou Cheng</a>. My current research explores <strong>AI Agent Watermarking</strong>—investigating imperceptible, verifiable, and robust provenance mechanisms for autonomous LLM agents across multi-step reasoning and tool-use trajectories.",
       "hero.copyEmail": "Copy Email",
       "hero.copied": "Copied!",
       "hero.location": "Shanghai, China",
@@ -26,7 +26,9 @@
       "card.majorLabel": "Major",
       "card.majorVal": "Computer Science & Technology",
       "card.standingLabel": "Standing",
-      "card.standingVal": "Sophomore (Undergraduate)",
+      "card.standingVal": "Sophomore (2025 – 2029)",
+      "card.advisorLabel": "Advisor",
+      "card.advisorVal": "Prof. Pengzhou Cheng",
 
       "research.title": "Research Interests",
       "research.subtitle":
@@ -45,10 +47,10 @@
       "education.subtitle": "Academic background and current degree program.",
       "education.university": "Shanghai University",
       "education.school": "School of Computer Engineering and Science",
-      "education.period": "Sophomore · Present",
+      "education.period": "2025 – 2029 · Sophomore",
       "education.degree": "B.Eng. in Computer Science and Technology",
       "education.detail":
-        "Building a solid foundation in algorithms, systems, and machine learning while actively conducting early-stage independent and mentored research on AI Agent Watermarking.",
+        "Building a solid foundation in algorithms, systems, and machine learning while conducting undergraduate research on AI Agent Watermarking under the supervision of <a href=\"https://openreview.net/profile?id=~Pengzhou_Cheng1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-link\">Prof. Pengzhou Cheng</a>.",
       "education.location": "Shanghai, China",
       "education.domain": "Domain: shu.edu.cn",
 
@@ -70,8 +72,7 @@
       "contact.affiliationLabel": "Affiliation",
       "contact.affiliationValue":
         "School of Computer Engineering and Science, Shanghai University",
-      "contact.addressLabel": "Location",
-      "contact.addressValue": "Shanghai, China",
+      "contact.profilesLabel": "Academic Profiles",
 
       "footer.affiliation": "Shanghai University",
       "footer.updated": "Last updated: December 2026"
@@ -87,7 +88,7 @@
       "hero.affiliation":
         "计算机科学与技术专业 大二本科生<br /><strong>上海大学</strong> 计算机工程与科学学院",
       "hero.bio":
-        "我是上海大学计算机工程与科学学院计算机科学与技术专业的大二本科生。目前主要聚焦于 <strong>AI Agent 水印（Agent Watermarking）</strong>方向的研究，关注面向大语言模型智能体多步推理与工具调用轨迹的隐蔽性、可验证性与鲁棒性溯源机制。",
+        "我是上海大学计算机工程与科学学院计算机科学与技术专业的大二本科生，师从<a href=\"https://openreview.net/profile?id=~Pengzhou_Cheng1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-link\">程彭洲老师</a>。目前主要聚焦于 <strong>AI Agent 水印（Agent Watermarking）</strong>方向的研究，关注面向大语言模型智能体多步推理与工具调用轨迹的隐蔽性、可验证性与鲁棒性溯源机制。",
       "hero.copyEmail": "复制邮箱",
       "hero.copied": "已复制",
       "hero.location": "中国 · 上海",
@@ -100,7 +101,9 @@
       "card.majorLabel": "专业",
       "card.majorVal": "计算机科学与技术",
       "card.standingLabel": "年级",
-      "card.standingVal": "本科大二",
+      "card.standingVal": "本科大二（2025 – 2029）",
+      "card.advisorLabel": "导师",
+      "card.advisorVal": "程彭洲（上海大学）",
 
       "research.title": "研究方向",
       "research.subtitle": "探索面向自主 AI 智能体的可验证水印与溯源技术。",
@@ -118,10 +121,10 @@
       "education.subtitle": "当前就读院校与专业信息。",
       "education.university": "上海大学（Shanghai University）",
       "education.school": "计算机工程与科学学院",
-      "education.period": "本科大二 · 在读",
+      "education.period": "2025 – 2029 · 本科大二",
       "education.degree": "工学学士（在读）· 计算机科学与技术",
       "education.detail":
-        "在夯实算法、计算机系统与机器学习基础课程的同时，正积极开展 AI Agent 水印方向的早期科研探索。",
+        "在夯实算法、计算机系统与机器学习基础课程的同时，在<a href=\"https://openreview.net/profile?id=~Pengzhou_Cheng1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-link\">程彭洲老师</a>指导下开展 AI Agent 水印方向的本科科研探索。",
       "education.location": "中国 · 上海",
       "education.domain": "机构域名：shu.edu.cn",
 
@@ -138,8 +141,7 @@
       "contact.emailLabel": "学校邮箱",
       "contact.affiliationLabel": "所属机构",
       "contact.affiliationValue": "上海大学 计算机工程与科学学院",
-      "contact.addressLabel": "所在地",
-      "contact.addressValue": "中国 · 上海",
+      "contact.profilesLabel": "学术主页",
 
       "footer.affiliation": "上海大学",
       "footer.updated": "最后更新：2026年12月"

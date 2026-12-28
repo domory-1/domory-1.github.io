@@ -466,6 +466,64 @@ p {
   opacity: 0.45;
 }
 
+.inline-link {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-color: rgba(30, 58, 138, 0.28);
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+[data-theme="dark"] .inline-link {
+  text-decoration-color: rgba(147, 197, 253, 0.35);
+}
+
+.inline-link:hover {
+  text-decoration-color: var(--accent-hover);
+}
+
+.social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+}
+
+.social-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.38rem 0.78rem;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition), color var(--transition), background-color var(--transition), transform var(--transition);
+}
+
+.social-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  transform: translateY(-1px);
+}
+
+.mono-fact {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.contact-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text-muted);
+}
+
 /* Profile Identity Card */
 .profile-card {
   background: var(--bg-elevated);
